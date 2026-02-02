@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <title>Police Department</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Los Santos Police Department</h1>
+  <p>Protect & Serve</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#ranks">Ranks</a>
+  <a href="#apply">Apply</a>
+</nav>
+
+<section id="about">
+  <h2>Σχετικά με το PD</h2>
+  <p>Καλώς ήρθατε στο PD του server μας.</p>
+</section>
+
+<section id="ranks">
+  <h2>Βαθμοί</h2>
+  <ul>
+    <li>Chief</li>
+    <li>Captain</li>
+    <li>Lieutenant</li>
+    <li>Officer</li>
+    <li>Cadet</li>
+  </ul>
+</section>
+
+<section id="apply">
+  <h2>Αίτηση</h2>
+  <form action="https://formspree.io/f/XXXXXXX" method="POST">
+    <input type="text" name="name" placeholder="Όνομα" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <textarea name="message" placeholder="Γιατί θέλεις PD;" required></textarea>
+    <button type="submit">Υποβολή</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 FiveM PD</p>
+</footer>
+
+</body>
+</html>
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+header {
+  background: #111827;
+  padding: 30px;
+  text-align: center;
+}
+
+nav {
+  background: #1f2933;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: #38bdf8;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+section {
+  padding: 30px;
+}
+
+input, textarea {
+  width: 100%;
+  max-width: 400px;
+  padding: 10px;
+  margin: 5px 0;
+}
+
+button {
+  padding: 10px 20px;
+  background: #38bdf8;
+  border: none;
+  cursor: pointer;
+}
